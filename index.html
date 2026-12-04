@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>La Toledana · Gestión de la asociación</title>
+  <meta name="theme-color" content="#f5f1ea" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="preload" href="vendor/fuentes/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="vendor/fuentes/gabarito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <script type="importmap">{ "imports": { "vue": "./vendor/vue.esm-browser.prod.js" } }</script>
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>Esta aplicación necesita JavaScript activado.</noscript>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol !== "file:") window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

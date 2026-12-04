@@ -1,0 +1,61 @@
+/* Identidad de La Toledana: piedra clara de Ávila, tinta azul pizarra y verde encina, con acentos de sol (ocre).
+   Densidad parecida al portal de prácticas: letra contenida y buen contraste, para ver muchas filas a la vez.
+   Tipografía: Atkinson Hyperlegible Next (texto; hecha para baja visión) y Gabarito (títulos y cifras).
+   Ambas con licencia SIL OFL, guardadas en vendor/fuentes (no se cargan de Google). */
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("../vendor/fuentes/atkinson-hyperlegible-next.woff2") format("woff2");
+  font-weight: 200 800; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Gabarito";
+  src: url("../vendor/fuentes/gabarito.woff2") format("woff2");
+  font-weight: 400 900; font-style: normal; font-display: swap;
+}
+
+:root {
+  --letra-texto: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --letra-titulo: "Gabarito", "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
+
+  /* Fondos (piedra) */
+  --fondo: #f5f1ea;
+  --superficie: #ffffff;
+  --superficie-2: #faf7f2;
+  --borde: #e3dccf;
+  --borde-fuerte: #c9bfae;
+
+  /* Tinta */
+  --tinta: #1c2433;
+  --tinta-2: #3b4556;
+  --tinta-3: #5d6676;
+
+  /* Verde encina: acción principal */
+  --verde: #1f6b4f;
+  --verde-osc: #154d39;
+  --verde-claro: #e3f1ea;
+
+  /* Azul carnet (el de la cartulina de actividad) */
+  --azul: #1f6f8b;
+  --azul-claro: #def0f4;
+
+  /* Sol: acentos y marca */
+  --sol: #d98e1f;
+  --sol-claro: #fbefd8;
+
+  /* Estados */
+  --ok: #1a7a45; --ok-fondo: #e2f4e8;
+  --impago: #b3261e; --impago-fondo: #fde8e6; --impago-borde: #f3b8b2;
+  --aviso: #8a5a00; --aviso-fondo: #fff4d9;
+
+  --marca-fondo: #fffaf0; --marca-trazo: #1c2433;
+
+  --radio-p: 10px; --radio: 16px; --radio-g: 24px;
+  --sombra: 0 1px 2px rgba(28, 36, 51, .05), 0 8px 24px rgba(28, 36, 51, .06);
+  --sombra-g: 0 20px 50px rgba(28, 36, 51, .22);
+  --foco: 0 0 0 3px var(--superficie), 0 0 0 6px var(--azul);
+
+  --ancho-max: 1180px;
+  --alto-boton: 42px;
+  color-scheme: light;
+}
